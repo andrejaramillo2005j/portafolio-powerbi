@@ -1,0 +1,7 @@
+PORTAFOLIO – ESTEBAN JARAMILLO
+
+1. Extrae todo el ZIP y abre index.html desde la carpeta extraída.
+2. Conserva las carpetas certificados, imagenes y proyectos junto al index.html.
+3. Incluye siete PBIX, dos Excel, cinco certificados, foto de perfil, siete capturas de Power BI y dos capturas reales de Excel.
+4. Comprueba los siete enlaces interactivos en una ventana de incógnito; no se ha comprobado su disponibilidad remota.
+5. Esta copia es para revisión local. Antes de publicar, confirma la autorización para compartir los datos y archivos. Si D7 contiene datos de clientes no autorizados, no publiques el PBIX ni el enlace público; revoca el código de publicación de Power BI y utiliza una versión anonimizada o acceso restringido al profesor. Revisa también si deseas publicar tu teléfono y correo.
